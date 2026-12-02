@@ -23,4 +23,6 @@ Za to nisem uporabila umetne inteligence 👩🏻‍🦽‍➡️
 ## Spletna stran moje šole 😎
 -https://ers.scng.si/ 
 
+##  predstavitev imaste dodano
+
 
