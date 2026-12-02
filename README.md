@@ -1,3 +1,4 @@
+[Kdo sem.pdf](https://github.com/user-attachments/files/35731145/Kdo.sem.pdf)
 
 
 # Ojla? jaz sem Eva!
