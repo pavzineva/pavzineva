@@ -1,5 +1,3 @@
-[Kdo sem.pdf](https://github.com/user-attachments/files/35731145/Kdo.sem.pdf)
-
 
 # Ojla? jaz sem Eva!
 
@@ -25,5 +23,5 @@ Za to nisem uporabila umetne inteligence 👩🏻‍🦽‍➡️
 -https://ers.scng.si/ 
 
 ##  predstavitev imaste dodano
-
+[Kdo sem.pdf](https://github.com/user-attachments/files/35731145/Kdo.sem.pdf)
 
